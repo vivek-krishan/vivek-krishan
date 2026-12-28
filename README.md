@@ -40,8 +40,7 @@ A logistics platform with real-time bookings, payments and live location trackin
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/experience-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/experience-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/experience-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
   <img src="assets/experience-light.svg" width="100%" alt="My career as a git graph, newest first. Full Stack Developer at Neo Metaventures, September 2025 to present: I own the ERP backend, lead the point-of-sale platform and mentor developers. Graduated with a B.Tech in Computer Science from Usha Martin University, July 2025. Full Stack Developer Intern at Anonz Future, September 2024 to May 2025: built Rider's Kart, a multi-vendor marketplace and the BITO trade platform in a team of five. Web Developer Intern at Navodita Infotech, January to February 2024: shipped a production admin panel for products, orders and stock. Started B.Tech, September 2021.">
 </picture>
@@ -51,8 +50,7 @@ A logistics platform with real-time bookings, payments and live location trackin
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolkit-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
   <img src="assets/toolkit-light.svg" width="100%" alt="My stack in five layers. Interface: React, Next.js, Tailwind CSS, Redux, Zustand, shadcn/ui, Radix UI. Services: Node.js, NestJS, Express, Hono, GraphQL, WebSockets, BullMQ, Vendure. AI: OpenAI API, Llama 2 fine-tuning. Data: PostgreSQL, MongoDB, Redis, Prisma. Delivery: Docker, GitHub Actions, Turborepo, Vercel, Netlify.">
 </picture>
