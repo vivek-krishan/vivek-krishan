@@ -1,113 +1,61 @@
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+  <img src="assets/hero-light.webp" width="100%" alt="Vivek Krishan, Full Stack Engineer">
+</picture>
+</p>
 
+I'm a full stack engineer at **Neo Metaventures**, where I own the backend of a fashion-tech ERP and lead its point-of-sale platform. I work mostly in TypeScript, from Node.js services and GraphQL APIs to the React and Next.js apps that use them. I'm based in Hyderabad, India, and work remotely.
 
-### Vivek Krishan  
-<img src="https://ik.imagekit.io/VivekObroy/Portfolio%20Images/Me.png?updatedAt=1766473521621" align="left" height="200" width="200" />  
-  
+[LinkedIn](https://linkedin.com/in/vivek-krishan-16705a241) &nbsp;·&nbsp; [Email](mailto:vivekkrishan999@gmail.com) &nbsp;·&nbsp; [Instagram](https://instagram.com/mr.__krishan_)
 
-### <div align="center">I'm Vivek, a full-time full-stack web developer 👨‍💻 working remotely since 2025 🚀</div>  
-  
+## Selected work
 
-- 🔭 I’m currently working on SaaS product with Neo Metaventures  
-  
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-erp-dark.svg"><img src="assets/work-erp-light.svg" width="420" alt="Fashion-tech ERP: the backend for 8+ business domains, with a BFF layer joining 4+ enterprise systems"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-storefronts-dark.svg"><img src="assets/work-storefronts-light.svg" width="420" alt="Multi-tenant storefronts: 5+ themes running on one shared core, load-tested to 2,000+ concurrent checkout sessions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-smart-guide-dark.svg"><img src="assets/work-smart-guide-light.svg" width="420" alt="Smart Guide: AI grading with 92% accuracy against human graders, with batches cut from 4 hours to 30 minutes"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-riders-kart-dark.svg"><img src="assets/work-riders-kart-light.svg" width="420" alt="Rider's Kart: logistics with real-time bookings, payments and live tracking, with ETA inaccuracies cut by 65%"></picture>
+</p>
 
-- 🌱 I’m currently learning new technologies used in industries, and best practices  
-  
+<details>
+<summary>More about each project</summary>
+<br>
 
-- ❓ Ask me about anything related to MERN stack and related technologies  
-  
+**Fashion-tech ERP and point of sale** · Neo Metaventures<br>
+The backend covers 8+ business domains, with custom ERP modules and Vendure extensions. A backend-for-frontend layer connects 4+ enterprise systems and cut integration complexity by 50–60%. The product customization engine I built increased custom orders by 40%.
 
-- ⚡ Fun fact: I have little OCD for unstructured code.  
-  
+**Multi-tenant e-commerce monorepo**<br>
+One pnpm and Turborepo codebase that runs 5+ storefront themes on the same API, caching and cart logic. A custom Vendure plugin switches features and layouts per tenant without touching the TSX. Load-tested to 2,000+ concurrent checkout sessions.
 
-<br/>  
+**Smart Guide**<br>
+An AI platform for grading academic work, built with Next.js, GPT-4 and a fine-tuned Llama 2 that reached 92% accuracy against human graders. Batch processing cut each grading cycle from 4 hours to 30 minutes.
 
+**Rider's Kart** · Anonz Future<br>
+A logistics platform with real-time bookings, payments and live location tracking. It reduced ETA inaccuracies by 65%.
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+</details>
 
+## Experience
 
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/experience-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/experience-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img src="assets/experience-light.svg" width="100%" alt="My career as a git graph, newest first. Full Stack Developer at Neo Metaventures, September 2025 to present: I own the ERP backend, lead the point-of-sale platform and mentor developers. Graduated with a B.Tech in Computer Science from Usha Martin University, July 2025. Full Stack Developer Intern at Anonz Future, September 2024 to May 2025: built Rider's Kart, a multi-vendor marketplace and the BITO trade platform in a team of five. Web Developer Intern at Navodita Infotech, January to February 2024: shipped a production admin panel for products, orders and stock. Started B.Tech, September 2021.">
+</picture>
+</p>
 
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>  
-<a href="https://www.chartjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" height="50" /></a>  
-<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="50" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
-<a href="https://www.prisma.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/prisma.png" alt="Prisma" height="50" /></a>  
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
-</div>
+## Toolkit
 
-</td><td valign="top" width="33%">
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolkit-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/toolkit-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+  <img src="assets/toolkit-light.svg" width="100%" alt="My stack in five layers. Interface: React, Next.js, Tailwind CSS, Redux, Zustand, shadcn/ui, Radix UI. Services: Node.js, NestJS, Express, Hono, GraphQL, WebSockets, BullMQ, Vendure. AI: OpenAI API, Llama 2 fine-tuning. Data: PostgreSQL, MongoDB, Redis, Prisma. Delivery: Docker, GitHub Actions, Turborepo, Vercel, Netlify.">
+</picture>
+</p>
 
-
-
-### Backend  
-<div align="center">  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://nestjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nestjs.svg" alt="NestJS" height="50" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://github.com/vivek-krishan" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/vivek-krishan-16705a241" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/mr.__krishan_" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-</div>  
-
-<br/>    
-
-<br/>  
-
-  
-
-<br/>  
-
-
-<br />
-
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+**Languages:** TypeScript, JavaScript, Python, C and C++
